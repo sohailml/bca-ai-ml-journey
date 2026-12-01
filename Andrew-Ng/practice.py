@@ -7,7 +7,7 @@ def model_output(w,b):
     for i in range(m):
         f_wb[i] = w*x[i] + b
     return f_wb
-# print(model_output(200,100))
+print(model_output(200,100))
 
 def compute_cost(x,y,w,b):
     m = x.shape[0]
