@@ -1,5 +1,3 @@
-
-
 # 🚀 Day 97 — AI/ML Learning Journey
 
 📅 **Date:** 2 December 2026  
@@ -37,18 +35,18 @@ Example: House Price Prediction
 
 Ab model multiple parameters use karta hai:
 
-\[
+$$
 f_{\vec{w},b}(\vec{x})=
 w_1x_1+w_2x_2+\cdots+w_nx_n+b
-\]
+$$
 
 ### 2. Vector Form
 
 Multiple Linear Regression ko compact form mein represent karne ke liye vector notation use hoti hai.
 
-\[
+$$
 \boxed{f_{\vec{w},b}(\vec{x})=\vec{w}\cdot\vec{x}+b}
-\]
+$$
 
 Yahan:
 
@@ -77,9 +75,9 @@ print(result)
 
 Calculation:
 
-\[
+$$
 (2\times1)+(3\times2)+(4\times3)=20
-\]
+$$
 
 ### 4. Vectorization
 
