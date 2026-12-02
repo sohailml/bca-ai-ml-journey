@@ -22,9 +22,9 @@ Aaj Week 2 ka first topic start kiya: **Multiple Linear Regression**.
 
 Week 1 mein humne Simple Linear Regression padha tha, jisme sirf ek feature use hota tha.
 
-\[
+$$
 f_{w,b}(x)=wx+b
-\]
+$$
 
 Lekin real-world problems mein prediction ke liye multiple features ki zaroorat hoti hai.
 
