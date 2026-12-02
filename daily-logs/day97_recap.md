@@ -50,7 +50,7 @@ $$
 
 Yahan:
 
-- \(\vec{w}\) — Weights ka vector.
+- $$\(\vec{w}\)$$ — Weights ka vector.
 - \(\vec{x}\) — Features ka vector.
 - \(b\) — Bias.
 - \(\vec{w}\cdot\vec{x}\) — Dot product.
