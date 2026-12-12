@@ -30,6 +30,7 @@ Aaj college subjects ke notes bhi complete kiye:
 - C Programming — Unit 8
 - Web Programming — Unit 6
 - Web Programming — Unit 7
+- technical communication — Unit 6
 
 ## 🎯 Today's Progress
 
@@ -37,6 +38,7 @@ Aaj college subjects ke notes bhi complete kiye:
 - College Classes: 4 Attended
 - C Programming: Unit 8 Notes Completed
 - Web Programming: Unit 6 & 7 Notes Completed
+- Technical Communication: Unit 6 Notes Completed
 
 Aaj busy schedule ke bawajood Python practice aur college work dono manage kiye.
 
