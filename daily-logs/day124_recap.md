@@ -46,19 +46,13 @@ Is algorithm ka main objective Logistic Regression ke Cost Function ko minimize 
 **Gradient with respect to weight:**
 
 $$
-\frac{\partial J}{\partial w_j}
-=
-\frac{1}{m}\sum_{i=1}^{m}
-\left(f_{\vec{w},b}(\vec{x}^{(i)})-y^{(i)}\right)x_j^{(i)}
+\frac{\partial J}{\partial w_j} = \frac{1}{m}\sum_{i=1}^{m} \left(f_{\vec{w},b}(\vec{x}^{(i)})-y^{(i)}\right)x_j^{(i)}
 $$
 
 **Gradient with respect to bias:**
 
 $$
-\frac{\partial J}{\partial b}
-=
-\frac{1}{m}\sum_{i=1}^{m}
-\left(f_{\vec{w},b}(\vec{x}^{(i)})-y^{(i)}\right)
+\frac{\partial J}{\partial b} = \frac{1}{m}\sum_{i=1}^{m}\left(f_{\vec{w},b}(\vec{x}^{(i)})-y^{(i)}\right)
 $$
 
 ### Parameter Update Rules
